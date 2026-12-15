@@ -1,0 +1,6 @@
+streamlit>=1.40
+google-genai>=1.0
+openai>=1.50
+python-dotenv>=1.0
+markdown>=3.5
+pytest>=8.0
